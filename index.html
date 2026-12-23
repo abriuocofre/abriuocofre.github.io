@@ -736,5 +736,28 @@ h2{
 })();
 </script>
 
+<script>
+/* Canal de origem (23/12/2026): ?c=tg|th|fb|ig|wa no endereco troca SO' a
+   etiqueta do link das lojas, para o relatorio de cada loja separar os canais;
+   sem ?c= vale "site". Nao redireciona: quem vai a loja e' o visitante, pelo
+   clique. Se este trecho falhar, os links ficam como estao no HTML. */
+(function () {
+  try {
+    var c = new URLSearchParams(location.search).get("c");
+    var ML = { tg: "1kwAhMs", fb: "1dJk6Hx", th: "2it9CsH", ig: "2LqQu4K", wa: "1UggUpv", site: "2VHXoyN" };
+    if (!Object.prototype.hasOwnProperty.call(ML, c)) { c = "site"; }
+    var links = document.querySelectorAll("a[href]");
+    for (var i = 0; i < links.length; i++) {
+      var h = links[i].getAttribute("href");
+      if (h === "https://meli.la/1EHvp2P") {
+        links[i].setAttribute("href", "https://meli.la/" + ML[c]);
+      } else if (/^https:\/\/(www\.)?amazon\.com\.br\//.test(h)) {
+        links[i].setAttribute("href", h.replace(/([?&]tag=)abriuocofre[a-z]*-20(?=&|$)/, "$1abriuocofre" + c + "-20"));
+      }
+    }
+  } catch (e) {}
+})();
+</script>
+
 </body>
 </html>
