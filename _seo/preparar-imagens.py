@@ -69,7 +69,7 @@ def escrever_no_ofertas(feitos):
 
     Era o unico elo feito a mao da esteira: o script sempre soube qual foto
     pertence a qual oferta (e o `feitos`), mas quem escrevia o caminho no
-    ofertas.js era o Arimar. Resultado medido em 16/09/2026: as 14 ofertas
+    ofertas.js era o dono. Resultado medido em 16/09/2026: as 14 ofertas
     novas ficaram com `imagem: ""` e SUMIRAM do gerador de pins (42 de 56).
 
     O que ele NAO faz, de proposito:
