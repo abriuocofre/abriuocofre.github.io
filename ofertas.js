@@ -127,15 +127,6 @@ const OFERTAS = [
     link:   "https://www.amazon.com.br/dp/B0D96V7WRB?tag=abriuocofre-20"
   },
   {
-    loja:   "mercadolivre",
-    titulo: "Gel-creme facial",
-    texto:  "Textura em gel: seca rápido e não deixa o rosto pegajoso.",
-    preco:  "",
-    selo:   "+100 mil vendidos",
-    imagem: "img/ofertas/mlf-07-gel-facial-garnier.jpg",
-    link:   "https://meli.la/22zbnt4"
-  },
-  {
     loja:   "amazon",
     titulo: "Aspirador automotivo",
     texto:  "Areia do tapete e migalha do banco saem sem tomada.",
