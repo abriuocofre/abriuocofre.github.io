@@ -98,7 +98,7 @@ def limpa_titulo(legenda: str) -> str:
         t = linha.strip()
         if not t or t.startswith("#") or t.lower().startswith("http"):
             continue
-        t = re.sub(r"^[^\wÀ-ÿ\"“]+", "", t).strip()
+        t = re.sub(r"^[^\wÀ-ÿ\"“«]+", "", t).strip()
         t = re.sub("[\U0001F000-\U0001FAFF☀-➿️‍]+", "", t).strip()
         if len(t) < 6:
             continue
