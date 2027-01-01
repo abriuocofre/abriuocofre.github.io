@@ -2302,5 +2302,311 @@
     "selo": "achado do dia",
     "resumo": "Cadeira de escritório Redragon Office Hela cinza e branca, com apoio lombar e encosto em malha.",
     "link": "https://www.amazon.com.br/dp/B0DJCFVZ3H?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-a-morte-de-ivan-ilitch-2-ed-principis",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-01-655552894X.jpg",
+    "titulo": "A Morte de Ivan Ilitch (2 ed.) – Principis",
+    "selo": "achado do dia",
+    "resumo": "Narrativa profunda sobre a vida e o fim.",
+    "link": "https://www.amazon.com.br/dp/655552894X?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-celular-motorola-razr-60-256gb-dobravel-azul-marinho",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-02-B0F8LJSC9B.jpg",
+    "titulo": "Celular Motorola Razr 60 256GB dobrável Azul Marinho",
+    "selo": "achado do dia",
+    "resumo": "Tela externa de 3,6 polegadas",
+    "link": "https://www.amazon.com.br/dp/B0F8LJSC9B?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-carregador-ugreen-65w-usb-c-3-portas-pd-gan",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-03-B091BRJSRN.jpg",
+    "titulo": "Carregador UGREEN 65W USB-C 3 Portas PD GaN",
+    "selo": "achado do dia",
+    "resumo": "Carrega laptops e smartphones rapidamente",
+    "link": "https://www.amazon.com.br/dp/B091BRJSRN?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-placa-de-video-msi-nvidia-geforce-rtx-3050-6gb-ddr6",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-04-B0CSPNYB42.jpg",
+    "titulo": "Placa de Vídeo MSI NVIDIA Geforce RTX 3050 6GB DDR6",
+    "selo": "achado do dia",
+    "resumo": "Desempenho Full HD com ótima relação custo-benefício.",
+    "link": "https://www.amazon.com.br/dp/B0CSPNYB42?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-notebook-acer-aspire-go-15-core-i5-16gb-512gb-ssd",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-05-B0FY3TV864.jpg",
+    "titulo": "Notebook Acer Aspire Go 15 Core i5 16GB 512GB SSD",
+    "selo": "achado do dia",
+    "resumo": "Intel Core i5 de 13ª geração com 8 núcleos",
+    "link": "https://www.amazon.com.br/dp/B0FY3TV864?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-notebook-asus-vivobook-15-ryzen-7-16gb-512gb-ssd",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-06-B0F85P7QB8.jpg",
+    "titulo": "Notebook ASUS Vivobook 15 Ryzen 7 16GB 512GB SSD",
+    "selo": "achado do dia",
+    "resumo": "Tela Full HD de 15,6 polegadas",
+    "link": "https://www.amazon.com.br/dp/B0F85P7QB8?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-combo-logitech-mk250-bluetooth-abnt2-grafite",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-07-B0FLFWP47Z.jpg",
+    "titulo": "Combo Logitech MK250 Bluetooth ABNT2 Grafite",
+    "selo": "achado do dia",
+    "resumo": "Pareamento rápido sem USB",
+    "link": "https://www.amazon.com.br/dp/B0FLFWP47Z?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-mochila-bolsa-masculina-feminina-notebook",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-08-B0C8VN1S9F.jpg",
+    "titulo": "Mochila Bolsa Masculina Feminina Notebook",
+    "selo": "achado do dia",
+    "resumo": "Mochila de notebook resistente e prática",
+    "link": "https://www.amazon.com.br/dp/B0C8VN1S9F?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-jogo-de-cama-casal-buddemeyer-soft-cotton-4-pecas",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-09-B0FNFGZBR3.jpg",
+    "titulo": "Jogo de cama casal Buddemeyer Soft Cotton 4 peças",
+    "selo": "achado do dia",
+    "resumo": "Tecido percal de puro algodão, na cor branca",
+    "link": "https://www.amazon.com.br/dp/B0FNFGZBR3?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-cafe-com-deus-pai-vol-7",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-10-658593086X.jpg",
+    "titulo": "Café com Deus Pai Vol. 7",
+    "selo": "achado do dia",
+    "resumo": "Leitura que traz conforto e propósito ao leitor",
+    "link": "https://www.amazon.com.br/dp/658593086X?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-marmita-termica-infantil-rosa-550-ml",
+    "loja": "amazon",
+    "arte": "artes/amz6-b4-13-B0HGS2Q1CY.jpg",
+    "titulo": "Marmita térmica infantil rosa, 550 ml",
+    "selo": "achado do dia",
+    "resumo": "Bandeja interna removível em aço inox 304.",
+    "link": "https://www.amazon.com.br/dp/B0HGS2Q1CY?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-o-pequeno-principe-edicao-de-luxo-em-capa-dura",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-12-6559801365.jpg",
+    "titulo": "O Pequeno Príncipe, edição de luxo em capa dura",
+    "selo": "achado do dia",
+    "resumo": "De Antoine de Saint-Exupéry",
+    "link": "https://www.amazon.com.br/dp/6559801365?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-monitor-samsung-uhd-4k-32-polegadas-serie-uj59",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-13-B0BQ7KJ9NV.jpg",
+    "titulo": "Monitor Samsung UHD 4K 32 polegadas, série UJ59",
+    "selo": "achado do dia",
+    "resumo": "Resolução quatro vezes superior à Full HD",
+    "link": "https://www.amazon.com.br/dp/B0BQ7KJ9NV?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-isdin-protetor-solar-facial-fusion-water-5-stars",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-14-B09SMBB1KN.jpg",
+    "titulo": "ISDIN Protetor Solar Facial Fusion Water 5 Stars",
+    "selo": "achado do dia",
+    "resumo": "Textura ultraleve de absorção imediata sem resíduos.",
+    "link": "https://www.amazon.com.br/dp/B09SMBB1KN?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-geonav-power-bank-10-000-mah-pb10magow-off-white",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-15-B0D3NDBHQ7.jpg",
+    "titulo": "Geonav Power Bank 10.000 mAh PB10MAGOW Off White",
+    "selo": "achado do dia",
+    "resumo": "Carrega dois dispositivos simultaneamente",
+    "link": "https://www.amazon.com.br/dp/B0D3NDBHQ7?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-placa-de-video-pcyes-rx-550-4gb-gddr5",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-16-B0CV2C7WTB.jpg",
+    "titulo": "Placa de vídeo PCYES RX 550 4GB GDDR5",
+    "selo": "achado do dia",
+    "resumo": "Saídas DisplayPort, HDMI e DVI",
+    "link": "https://www.amazon.com.br/dp/B0CV2C7WTB?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-notebook-acer-nitro-v-15-rtx-4050-i5-16gb-512gb-ssd",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-17-B083LJQ37W.jpg",
+    "titulo": "Notebook Acer Nitro V 15 RTX 4050 i5 16GB 512GB SSD",
+    "selo": "achado do dia",
+    "resumo": "Placa NVIDIA GeForce RTX 4050 com 6 GB",
+    "link": "https://www.amazon.com.br/dp/B083LJQ37W?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-notebook-asus-vivobook-go-15-amd-ryzen-5",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-18-B0CYW2N6TX.jpg",
+    "titulo": "Notebook ASUS VivoBook Go 15, AMD Ryzen 5",
+    "selo": "achado do dia",
+    "resumo": "Desempenho rápido e confiável",
+    "link": "https://www.amazon.com.br/dp/B0CYW2N6TX?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-cartao-de-memoria-microsd-sandisk-256gb",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-19-B08JGHVW46.jpg",
+    "titulo": "Cartão de memória microSD SanDisk 256GB",
+    "selo": "achado do dia",
+    "resumo": "Mais espaço para fotos, músicas e filmes",
+    "link": "https://www.amazon.com.br/dp/B08JGHVW46?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-caderno-universitario-tilibra-capa-dura-zip-preto-80-folha",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-20-B07897QMWS.jpg",
+    "titulo": "Caderno universitário Tilibra capa dura zip preto 80 folhas",
+    "selo": "achado do dia",
+    "resumo": "Capa dura protege o conteúdo",
+    "link": "https://www.amazon.com.br/dp/B07897QMWS?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-jogo-de-cama-casal-karsten-200-fios-verde-campo",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-21-B0GFP5RKTM.jpg",
+    "titulo": "Jogo de cama casal Karsten 200 fios verde campo",
+    "selo": "achado do dia",
+    "resumo": "Algodão penteado, macio e respirável",
+    "link": "https://www.amazon.com.br/dp/B0GFP5RKTM?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-a-psicologia-financeira-de-morgan-housel",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-22-6555111100.jpg",
+    "titulo": "A psicologia financeira, de Morgan Housel",
+    "selo": "achado do dia",
+    "resumo": "De Morgan Housel",
+    "link": "https://www.amazon.com.br/dp/6555111100?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-ventilador-mondial-mesa-30cm-branco-azul",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-23-B08N1B3CHG.jpg",
+    "titulo": "Ventilador Mondial Mesa 30cm Branco/Azul",
+    "selo": "achado do dia",
+    "resumo": "Hélice de 6 pás",
+    "link": "https://www.amazon.com.br/dp/B08N1B3CHG?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-devocional-mulheres-2027-de-viviane-martinello",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-24-6555849932.jpg",
+    "titulo": "Devocional Mulheres 2027, de Viviane Martinello",
+    "selo": "achado do dia",
+    "resumo": "De Viviane Martinello",
+    "link": "https://www.amazon.com.br/dp/6555849932?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-apple-iphone-16e-de-128-gb",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-25-B0DXR7GNWJ.jpg",
+    "titulo": "Apple iPhone 16e de 128 GB",
+    "selo": "achado do dia",
+    "resumo": "Feito para o Apple Intelligence",
+    "link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-mascara-l-oreal-professionnel-absolut-repair-molecular",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-26-B0D7NZ3N7P.jpg",
+    "titulo": "Máscara L'Oréal Professionnel Absolut Repair Molecular",
+    "selo": "achado do dia",
+    "resumo": "Repara os danos e recupera a força",
+    "link": "https://www.amazon.com.br/dp/B0D7NZ3N7P?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-caixa-de-som-jbl-go-5-bluetooth-preta",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-27-B0H1F1VKJT.jpg",
+    "titulo": "Caixa de som JBL Go 5 Bluetooth, preta",
+    "selo": "achado do dia",
+    "resumo": "Cabe na palma da mão",
+    "link": "https://www.amazon.com.br/dp/B0H1F1VKJT?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-teclado-e-mouse-sem-fio-hp-230-preto",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-28-B0CVNMR68Z.jpg",
+    "titulo": "Teclado e mouse sem fio HP 230, preto",
+    "selo": "achado do dia",
+    "resumo": "Digitação silenciosa",
+    "link": "https://www.amazon.com.br/dp/B0CVNMR68Z?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-notebook-lenovo-ideapad-slim-3-core-3-8gb-256gb-ssd",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-29-B0G3CY35DN.jpg",
+    "titulo": "Notebook Lenovo IdeaPad Slim 3 Core 3 8GB 256GB SSD",
+    "selo": "achado do dia",
+    "resumo": "Tela IPS antirreflexo de 15,3 polegadas",
+    "link": "https://www.amazon.com.br/dp/B0G3CY35DN?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-notebook-asus-vivobook-go-15-ryzen-5-8gb-256gb-ssd",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-30-B0CQ2XRTNQ.jpg",
+    "titulo": "Notebook ASUS Vivobook Go 15 Ryzen 5 8GB 256GB SSD",
+    "selo": "achado do dia",
+    "resumo": "Processador AMD Ryzen 5 7520U",
+    "link": "https://www.amazon.com.br/dp/B0CQ2XRTNQ?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-fone-de-ouvido-redragon-zeus-lite-h510-lt-preto",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-31-B0F1C3MRMF.jpg",
+    "titulo": "Fone de ouvido Redragon Zeus Lite H510-LT preto",
+    "selo": "achado do dia",
+    "resumo": "Microfone removível com redução de ruído",
+    "link": "https://www.amazon.com.br/dp/B0F1C3MRMF?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-marca-texto-faber-castell-grifpen-estojo-com-6",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-32-B07QPCB3ZN.jpg",
+    "titulo": "Marca-texto Faber-Castell Grifpen, estojo com 6",
+    "selo": "achado do dia",
+    "resumo": "Seis cores em tons pastéis",
+    "link": "https://www.amazon.com.br/dp/B07QPCB3ZN?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-jogo-de-cama-casal-teka-crystal-120-fios-4-pecas",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-33-B0FNG1X2H1.jpg",
+    "titulo": "Jogo de cama casal Teka Crystal 120 fios, 4 peças",
+    "selo": "achado do dia",
+    "resumo": "Tecido de puro algodão",
+    "link": "https://www.amazon.com.br/dp/B0FNG1X2H1?tag=abriuocofrefb-20"
+  },
+  {
+    "apelido": "amz6-a-metamorfose-de-franz-kafka",
+    "loja": "amazon",
+    "arte": "artes/amz6-b1-34-8594318782.jpg",
+    "titulo": "A Metamorfose, de Franz Kafka",
+    "selo": "achado do dia",
+    "resumo": "De Franz Kafka",
+    "link": "https://www.amazon.com.br/dp/8594318782?tag=abriuocofrefb-20"
   }
 ]
