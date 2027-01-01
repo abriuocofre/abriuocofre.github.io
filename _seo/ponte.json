@@ -3258,7 +3258,7 @@
     "link": "https://www.amazon.com.br/dp/855101305X?tag=abriuocofrefb-20"
   },
   {
-    "apelido": "maquininha-point-mini",
+    "apelido": "maquininha-point-mini", "sem_comissao": true,
     "loja": "mercadolivre",
     "arte": "artes/maquininha-point-mini-4x5.jpg",
     "titulo": "Maquininha Point Mini NFC 2, do Mercado Pago",
@@ -3267,7 +3267,7 @@
     "link": "https://meli.la/1LKUPnL"
   },
   {
-    "apelido": "maquininha-point-smart",
+    "apelido": "maquininha-point-smart", "sem_comissao": true,
     "loja": "mercadolivre",
     "arte": "artes/maquininha-point-smart-4x5.jpg",
     "titulo": "Maquininha Point Smart 2, do Mercado Pago",

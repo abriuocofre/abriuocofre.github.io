@@ -220,6 +220,10 @@ def pagina(p: dict) -> str:
     # so' pagina com a etiqueta fb (a de padrao); ponte feita para o Telegram (tg) fica como esta'
     rede_js = SCRIPT_REDE if p["loja"] == "amazon" and "tag=abriuocofrefb-20" in p["link"] else ""
     rodape = loja.get("rodape") or "Abriu o Cofre é participante de programas de afiliados. Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas. Nas demais lojas, o canal também recebe comissão — você paga exatamente o mesmo preço."
+    venda = "se você comprar por ele, o canal recebe uma comissão e você paga o mesmo preço"
+    if p.get("sem_comissao"):  # D-146 (01/01/2027): maquininha sem a frase de comissão; #publi fica
+        venda = "você paga o mesmo preço"
+        rodape = rodape.replace(" Nas demais lojas, o canal também recebe comissão — você paga exatamente o mesmo preço.", "")
     url = f"{SITE}/p/{p['apelido']}.html"
     img = f"{SITE}/img/ponte/{p['apelido']}-og.jpg"
     t = escape(p["titulo"])
@@ -281,7 +285,7 @@ def pagina(p: dict) -> str:
   <p><span class="selo">{escape(p.get("selo", ""))}</span></p>
   <p class="resumo">{r}</p>
   <figure class="foto"><a href="{link}" target="_blank" rel="sponsored nofollow noopener"><img src="../img/ponte/{p['apelido']}.jpg" alt="{t}" width="1080" height="1350"></a></figure>
-  <p class="aviso"><b>#publi</b> · Este é um link de afiliado: se você comprar por ele, o canal recebe uma comissão e você paga o mesmo preço. Preço e estoque mudam a qualquer momento — o que vale é o que estiver na página da loja.</p>
+  <p class="aviso"><b>#publi</b> · Este é um link de afiliado: {venda}. Preço e estoque mudam a qualquer momento — o que vale é o que estiver na página da loja.</p>
   <section class="bloco">
     <h2>Antes de comprar, confira</h2>
     <ul>
