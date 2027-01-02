@@ -270,26 +270,6 @@
   "ultimo_uso_no_grupo": ""
  },
  {
-  "id": "B077C3SY25",
-  "loja": "amazon",
-  "titulo": "Protetor solar corporal L'Oréal Paris",
-  "link": "https://www.amazon.com.br/dp/B077C3SY25?tag=abriuocofrewa-20",
-  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b4-04-B077C3SY25.jpg",
-  "tag": "#beleza",
-  "preco_maximo": null,
-  "ultimo_uso_no_grupo": ""
- },
- {
-  "id": "B077FWP5M4",
-  "loja": "amazon",
-  "titulo": "Filtro de linha ELG PowerCube 4 tomadas e 2 USB",
-  "link": "https://www.amazon.com.br/dp/B077FWP5M4?tag=abriuocofrewa-20",
-  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b2-13-B077FWP5M4.jpg",
-  "tag": "#achadinhos",
-  "preco_maximo": null,
-  "ultimo_uso_no_grupo": ""
- },
- {
   "id": "B077SYYBVZ",
   "loja": "amazon",
   "titulo": "Jogo de 2 frigideiras Tramontina",
@@ -297,56 +277,6 @@
   "imagem_url": "https://abriuocofre.github.io/artes/foto-amz-15-B077SYYBVZ.jpg",
   "tag": "#frigideira",
   "preco_maximo": 59.99,
-  "ultimo_uso_no_grupo": ""
- },
- {
-  "id": "B07897QMWS",
-  "loja": "amazon",
-  "titulo": "Caderno universitário Tilibra capa dura zip preto 80 folhas",
-  "link": "https://www.amazon.com.br/dp/B07897QMWS?tag=abriuocofrewa-20",
-  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b1-20-B07897QMWS.jpg",
-  "tag": "#voltaasaulas",
-  "preco_maximo": null,
-  "ultimo_uso_no_grupo": ""
- },
- {
-  "id": "B079VVY5FG",
-  "loja": "amazon",
-  "titulo": "Protetor solar corporal Neutrogena Sun Fresh FPS 70",
-  "link": "https://www.amazon.com.br/dp/B079VVY5FG?tag=abriuocofrewa-20",
-  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b3-04-B079VVY5FG.jpg",
-  "tag": "#beleza",
-  "preco_maximo": null,
-  "ultimo_uso_no_grupo": ""
- },
- {
-  "id": "B07DJN5QRG",
-  "loja": "amazon",
-  "titulo": "Pritt Cola Bastão, 40 g",
-  "link": "https://www.amazon.com.br/dp/B07DJN5QRG?tag=abriuocofrewa-20",
-  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b4-29-B07DJN5QRG.jpg",
-  "tag": "#voltaasaulas",
-  "preco_maximo": null,
-  "ultimo_uso_no_grupo": ""
- },
- {
-  "id": "B07FL84FV3",
-  "loja": "amazon",
-  "titulo": "Garrafinha Fresh Buba",
-  "link": "https://www.amazon.com.br/dp/B07FL84FV3?tag=abriuocofrewa-20",
-  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b4-13-B07FL84FV3.jpg",
-  "tag": "#voltaasaulas",
-  "preco_maximo": null,
-  "ultimo_uso_no_grupo": ""
- },
- {
-  "id": "B07GTLKMF5",
-  "loja": "amazon",
-  "titulo": "Dream Cream Máscara de Hidratação",
-  "link": "https://www.amazon.com.br/dp/B07GTLKMF5?tag=abriuocofrewa-20",
-  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b4-27-B07GTLKMF5.jpg",
-  "tag": "#beleza",
-  "preco_maximo": null,
   "ultimo_uso_no_grupo": ""
  },
  {
@@ -2498,5 +2428,75 @@
   "tag": "#games",
   "preco_maximo": null,
   "ultimo_uso_no_grupo": "2027-01-01"
+ },
+ {
+  "id": "B077C3SY25",
+  "loja": "amazon",
+  "titulo": "Protetor solar corporal L'Oréal Paris",
+  "link": "https://www.amazon.com.br/dp/B077C3SY25?tag=abriuocofrewa-20",
+  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b4-04-B077C3SY25.jpg",
+  "tag": "#beleza",
+  "preco_maximo": null,
+  "ultimo_uso_no_grupo": "2027-01-02"
+ },
+ {
+  "id": "B077FWP5M4",
+  "loja": "amazon",
+  "titulo": "Filtro de linha ELG PowerCube 4 tomadas e 2 USB",
+  "link": "https://www.amazon.com.br/dp/B077FWP5M4?tag=abriuocofrewa-20",
+  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b2-13-B077FWP5M4.jpg",
+  "tag": "#achadinhos",
+  "preco_maximo": null,
+  "ultimo_uso_no_grupo": "2027-01-02"
+ },
+ {
+  "id": "B07897QMWS",
+  "loja": "amazon",
+  "titulo": "Caderno universitário Tilibra capa dura zip preto 80 folhas",
+  "link": "https://www.amazon.com.br/dp/B07897QMWS?tag=abriuocofrewa-20",
+  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b1-20-B07897QMWS.jpg",
+  "tag": "#voltaasaulas",
+  "preco_maximo": null,
+  "ultimo_uso_no_grupo": "2027-01-02"
+ },
+ {
+  "id": "B079VVY5FG",
+  "loja": "amazon",
+  "titulo": "Protetor solar corporal Neutrogena Sun Fresh FPS 70",
+  "link": "https://www.amazon.com.br/dp/B079VVY5FG?tag=abriuocofrewa-20",
+  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b3-04-B079VVY5FG.jpg",
+  "tag": "#beleza",
+  "preco_maximo": null,
+  "ultimo_uso_no_grupo": "2027-01-02"
+ },
+ {
+  "id": "B07DJN5QRG",
+  "loja": "amazon",
+  "titulo": "Pritt Cola Bastão, 40 g",
+  "link": "https://www.amazon.com.br/dp/B07DJN5QRG?tag=abriuocofrewa-20",
+  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b4-29-B07DJN5QRG.jpg",
+  "tag": "#voltaasaulas",
+  "preco_maximo": null,
+  "ultimo_uso_no_grupo": "2027-01-02"
+ },
+ {
+  "id": "B07FL84FV3",
+  "loja": "amazon",
+  "titulo": "Garrafinha Fresh Buba",
+  "link": "https://www.amazon.com.br/dp/B07FL84FV3?tag=abriuocofrewa-20",
+  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b4-13-B07FL84FV3.jpg",
+  "tag": "#voltaasaulas",
+  "preco_maximo": null,
+  "ultimo_uso_no_grupo": "2027-01-02"
+ },
+ {
+  "id": "B07GTLKMF5",
+  "loja": "amazon",
+  "titulo": "Dream Cream Máscara de Hidratação",
+  "link": "https://www.amazon.com.br/dp/B07GTLKMF5?tag=abriuocofrewa-20",
+  "imagem_url": "https://abriuocofre.github.io/artes/amz6-b4-27-B07GTLKMF5.jpg",
+  "tag": "#beleza",
+  "preco_maximo": null,
+  "ultimo_uso_no_grupo": "2027-01-02"
  }
 ]
